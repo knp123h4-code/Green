@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GreenLens - 스마트 분리배출 도우미</title>
+  <link rel="stylesheet" href="./styles.css" />
+  <script type="module" src="./script.js"></script>
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <div class="logo">🌱</div>
+      <h1>GreenLens</h1>
+      <p>쓰레기 사진 한 장으로 분리배출을 쉽게!</p>
+    </header>
+
+    <section class="panel">
+      <label class="upload-label" for="photo">📷 쓰레기 사진 선택하기</label>
+      <input id="photo" type="file" accept="image/*" />
+      <div class="preview-wrap">
+        <img id="preview" alt="선택한 쓰레기 사진 미리보기" hidden />
+        <p id="preview-placeholder">사진을 선택하면 여기에 미리보기가 나타나요.</p>
+      </div>
+      <button id="analyze" type="button" disabled>AI로 분리배출 방법 알아보기</button>
+      <p id="status" class="status" aria-live="polite">사진을 선택해 주세요.</p>
+    </section>
+
+    <section id="result" class="result" aria-live="polite">
+      <h2>분석 결과</h2>
+      <p>사진을 분석하면 분리배출 방법이 여기에 표시됩니다.</p>
+    </section>
+
+    <footer>
+      <p>※ AI 분석은 참고용입니다. 실제 배출 방법은 거주 지역의 분리배출 기준을 확인하세요.</p>
+    </footer>
+  </main>
+</body>
+</html>
